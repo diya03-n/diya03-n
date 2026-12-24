@@ -1,7 +1,7 @@
 
-# 👋 Hi, I'm Diya Mandal
 
-<img align="right" width="300" src="https://github.com/user-attachments/assets/56271011-4c6b-4836-b51b-e45b5f3b45ae" />
+# 👋 Hi, I'm Diya Mandal
+<img align="right" width="300" height="390" alt="work" src="https://github.com/user-attachments/assets/700ec8ad-1ac6-42aa-ac94-b7c1358dd6c9" />
 
 ### MCA Student | Aspiring Software Developer
 
