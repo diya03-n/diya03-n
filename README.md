@@ -29,7 +29,7 @@
 
 ---
 
-### 📊 GitHub Statistics
+<!-- ### 📊 GitHub Statistics
 
 <p align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=diya03-n&show_icons=true&theme=radical&hide_border=true" />
@@ -40,7 +40,7 @@
 <img src="https://streak-stats.demolab.com?user=diya03-n&theme=radical&hide_border=true" />
 </p>
 
----
+--- -->
 
 ### 🤝 Let's Connect
 
