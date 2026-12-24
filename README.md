@@ -1,7 +1,7 @@
-<img width="647" height="656" alt="diya-office" src="https://github.com/user-attachments/assets/56271011-4c6b-4836-b51b-e45b5f3b45ae" />
+
 # 👋 Hi, I'm Diya Mandal
 
-<img align="right" width="300" src="assets/diya-office.gif" alt="Diya working at her desk" />
+<img align="right" width="300" src="https://github.com/user-attachments/assets/56271011-4c6b-4836-b51b-e45b5f3b45ae" />
 
 ### MCA Student | Aspiring Software Developer
 
